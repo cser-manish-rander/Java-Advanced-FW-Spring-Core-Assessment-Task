@@ -1,0 +1,19 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="
+ http://www.springframework.org/schema/beans
+ http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+ <bean id="student"
+  class="java_adv.spring_framework.Task_5.entity.Student"/>
+
+ <bean id="school"
+  class="java_adv.spring_framework.Task_5.entity.School">
+
+  <property name="students">
+   <list/>
+  </property>
+
+ </bean>
+
+</beans>
